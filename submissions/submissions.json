@@ -621,6 +621,8 @@
     "answer": "вфывыфв",
     "correctAnswer": "орган",
     "timestamp": "2026-12-04T15:42:07.852Z",
-    "status": "pending"
+    "status": "approved",
+    "reviewedAt": "2026-12-04T15:42:16.803Z",
+    "reviewer": "123"
   }
 ]
