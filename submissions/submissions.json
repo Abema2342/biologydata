@@ -607,6 +607,8 @@
     "answer": "орган",
     "correctAnswer": "орган",
     "timestamp": "2026-12-04T15:38:58.812Z",
-    "status": "pending"
+    "status": "rejected",
+    "reviewedAt": "2026-12-04T15:39:09.021Z",
+    "reviewer": "123"
   }
 ]
