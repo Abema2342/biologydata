@@ -148,6 +148,37 @@
           ]
         }
       ]
+    },
+    {
+      "id": "строение_рыбы",
+      "name": "Строение рыбы",
+      "questions": [
+        {
+          "id": 1796400589205,
+          "type": "image_labeling",
+          "text": "Выберите череп рыбы на фото",
+          "points": 1,
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxVdoTIGmY1jGf4fsjtNugqYLxcJwzRzT65Ndvs1SadiE48P3rMOpS95c&s=10",
+          "labels": [
+            {
+              "x": 6.500777604976673,
+              "y": 35.95467845211119,
+              "color": "#fa161c",
+              "accepted_answers": [
+                "череп"
+              ]
+            },
+            {
+              "x": 84.13685847589424,
+              "y": 33.62113764861771,
+              "color": "#fa161c",
+              "accepted_answers": [
+                "позвоночник"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
