@@ -624,5 +624,20 @@
     "status": "approved",
     "reviewedAt": "2026-12-04T15:42:16.803Z",
     "reviewer": "123"
+  },
+  {
+    "id": "sub_1796401366272_rlx06",
+    "questionId": 1796400589205,
+    "questionText": "Выберите череп рыбы на фото",
+    "questionType": "image_labeling",
+    "userId": "123",
+    "userName": "123",
+    "answer": {
+      "1796400589205_label_0": "череп",
+      "1796400589205_label_1": "позвоночник"
+    },
+    "correctAnswer": "",
+    "timestamp": "2026-12-04T16:22:46.272Z",
+    "status": "pending"
   }
 ]
