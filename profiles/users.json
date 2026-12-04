@@ -16,5 +16,11 @@
     "password": "123",
     "name": "123",
     "role": "admin"
+  },
+  {
+    "login": "1",
+    "password": "1",
+    "name": "1",
+    "role": "user"
   }
 ]
