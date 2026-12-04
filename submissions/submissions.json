@@ -672,6 +672,8 @@
     },
     "correctAnswer": "1: череп; 2: позвоночник",
     "timestamp": "2026-12-04T16:32:46.298Z",
-    "status": "pending"
+    "status": "rejected",
+    "reviewedAt": "2026-12-04T16:32:54.919Z",
+    "reviewer": "123"
   }
 ]
