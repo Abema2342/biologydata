@@ -576,7 +576,9 @@
     "answer": "орган",
     "correctAnswer": "орган",
     "timestamp": "2026-12-04T15:37:34.417Z",
-    "status": "pending"
+    "status": "approved",
+    "reviewedAt": "2026-12-04T15:37:56.412Z",
+    "reviewer": "123"
   },
   {
     "id": "sub_1796398656589_hj37l",
