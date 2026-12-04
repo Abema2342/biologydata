@@ -638,6 +638,8 @@
     },
     "correctAnswer": "",
     "timestamp": "2026-12-04T16:22:46.272Z",
-    "status": "pending"
+    "status": "rejected",
+    "reviewedAt": "2026-12-04T16:32:05.325Z",
+    "reviewer": "123"
   }
 ]
