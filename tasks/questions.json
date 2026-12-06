@@ -48,25 +48,7 @@
     {
       "id": "multiple_choice_multi",
       "name": "Выбор нескольких вариантов",
-      "questions": [
-        {
-          "id": 1795705609873,
-          "type": "multiple_choice",
-          "text": "тест",
-          "points": 1,
-          "options": [
-            "1",
-            "2",
-            "3",
-            "4"
-          ],
-          "is_multi_select": true,
-          "correct_indices": [
-            1,
-            2
-          ]
-        }
-      ]
+      "questions": []
     },
     {
       "id": "text_input",
