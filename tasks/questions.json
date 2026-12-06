@@ -46,11 +46,6 @@
       ]
     },
     {
-      "id": "multiple_choice_multi",
-      "name": "Выбор нескольких вариантов",
-      "questions": []
-    },
-    {
       "id": "text_input",
       "name": "Ввод ответа",
       "questions": [
