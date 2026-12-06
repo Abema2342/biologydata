@@ -156,7 +156,7 @@
         {
           "id": 1796400589205,
           "type": "image_labeling",
-          "text": "Подпишите части скелета рыбы на фото",
+          "text": "Подпишите структуры скелета рыбы на фото",
           "points": 1,
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxVdoTIGmY1jGf4fsjtNugqYLxcJwzRzT65Ndvs1SadiE48P3rMOpS95c&s=10",
           "labels": [
