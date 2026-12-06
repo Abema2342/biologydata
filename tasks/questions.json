@@ -152,7 +152,33 @@
     {
       "id": "строение_рыбы",
       "name": "Строение рыбы",
-      "questions": []
+      "questions": [
+        {
+          "id": 1796554309602,
+          "type": "image_labeling",
+          "text": "Подпишите структуры скелета рыбы",
+          "points": 1,
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxVdoTIGmY1jGf4fsjtNugqYLxcJwzRzT65Ndvs1SadiE48P3rMOpS95c&s=10",
+          "labels": [
+            {
+              "x": 7.744945567651633,
+              "y": 34.49751154497853,
+              "color": "#ff1a1f",
+              "accepted_answers": [
+                "череп"
+              ]
+            },
+            {
+              "x": 83.26594090202177,
+              "y": 31.5416931938868,
+              "color": "#ff1a1f",
+              "accepted_answers": [
+                "позвоночник"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
