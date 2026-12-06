@@ -1071,6 +1071,8 @@
     },
     "correctAnswer": "1: шляпка; 2: ламелы (пластинки); 3: ножка; 4: мицелий; 5: грибница",
     "timestamp": "2026-12-06T16:02:39.259Z",
-    "status": "pending"
+    "status": "approved",
+    "reviewedAt": "2026-12-06T16:02:48.134Z",
+    "reviewer": "123"
   }
 ]
