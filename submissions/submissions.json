@@ -976,5 +976,19 @@
     "correctAnswer": "1: вакуоль; 2: клеточная стенка; 3: целлюлозный диск; 4: два хлоропласта; 5: ядро; 6: пиреноид",
     "timestamp": "2026-12-06T15:33:45.371Z",
     "status": "pending"
+  },
+  {
+    "id": "sub_1796571227390_xqhd8",
+    "questionId": 1796554309602,
+    "questionText": "Подпишите структуры скелета рыбы",
+    "questionType": "image_labeling",
+    "userId": "123",
+    "userName": "123",
+    "answer": {
+      "1796554309602_label_0": "не"
+    },
+    "correctAnswer": "1: череп; 2: позвоночник",
+    "timestamp": "2026-12-06T15:33:47.390Z",
+    "status": "pending"
   }
 ]
