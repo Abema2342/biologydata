@@ -1074,5 +1074,19 @@
     "status": "approved",
     "reviewedAt": "2026-12-06T16:02:48.134Z",
     "reviewer": "123"
+  },
+  {
+    "id": "sub_1796643910166_4yhfw",
+    "questionId": 1796570525501,
+    "questionText": "Подпишите что обозначено цифрами на рисунке строение спирогиры",
+    "questionType": "image_labeling",
+    "userId": "123",
+    "userName": "123",
+    "answer": {
+      "1796570525501_label_5": "не"
+    },
+    "correctAnswer": "1: вакуоль; 2: клеточная стенка; 3: целлюлозный диск; 4: два хлоропласта; 5: ядро; 6: пиреноид",
+    "timestamp": "2026-12-07T11:45:10.166Z",
+    "status": "pending"
   }
 ]
