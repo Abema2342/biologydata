@@ -150,11 +150,11 @@
               "cells": [
                 {
                   "value": "бацилла",
-                  "is_hint": false
+                  "is_hint": true
                 },
                 {
                   "value": "палочковидная",
-                  "is_hint": true
+                  "is_hint": false
                 }
               ]
             },
@@ -174,11 +174,11 @@
               "cells": [
                 {
                   "value": "стрептококк",
-                  "is_hint": false
+                  "is_hint": true
                 },
                 {
                   "value": "шаровидные, выстраиваются в цепочки",
-                  "is_hint": true
+                  "is_hint": false
                 }
               ]
             },
@@ -198,11 +198,11 @@
               "cells": [
                 {
                   "value": "стафилококк",
-                  "is_hint": false
+                  "is_hint": true
                 },
                 {
                   "value": "округлые, соединяются в виноградные гроздья",
-                  "is_hint": true
+                  "is_hint": false
                 }
               ]
             },
