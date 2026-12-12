@@ -1152,5 +1152,19 @@
     "status": "rejected",
     "reviewedAt": "2026-12-12T10:41:15.843Z",
     "reviewer": "123"
+  },
+  {
+    "id": "sub_1797103690568_yrpw1",
+    "questionId": 1797072896018,
+    "questionText": "Укажите вид бактерий на фото",
+    "questionType": "image_labeling",
+    "userId": "123",
+    "userName": "123",
+    "answer": {
+      "1797072896018_label_0": "стрептококк"
+    },
+    "correctAnswer": "1: стрептококк",
+    "timestamp": "2026-12-12T19:28:10.568Z",
+    "status": "pending"
   }
 ]
