@@ -1118,5 +1118,19 @@
     "correctAnswer": "орган",
     "timestamp": "2026-12-12T09:54:44.625Z",
     "status": "pending"
+  },
+  {
+    "id": "sub_1797069286737_vtd3x",
+    "questionId": 1796569909406,
+    "questionText": "Подпишите что обозначено цифрами на рисунке строения эвглены зелёной",
+    "questionType": "image_labeling",
+    "userId": "123",
+    "userName": "123",
+    "answer": {
+      "1796569909406_label_1": "sdasdd"
+    },
+    "correctAnswer": "1: жгутик; 2: стигма; 3: хроматофор; 4: ядро; 5: пелликула; 6: сократительная вакуоль; 7: зерна парамила",
+    "timestamp": "2026-12-12T09:54:46.737Z",
+    "status": "pending"
   }
 ]
