@@ -1165,6 +1165,8 @@
     },
     "correctAnswer": "1: стрептококк",
     "timestamp": "2026-12-12T19:28:10.568Z",
-    "status": "pending"
+    "status": "approved",
+    "reviewedAt": "2026-12-12T19:28:18.731Z",
+    "reviewer": "123"
   }
 ]
