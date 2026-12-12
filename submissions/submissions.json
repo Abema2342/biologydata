@@ -1117,7 +1117,9 @@
     "answer": "jhhufdhgughfighguf",
     "correctAnswer": "орган",
     "timestamp": "2026-12-12T09:54:44.625Z",
-    "status": "pending"
+    "status": "rejected",
+    "reviewedAt": "2026-12-12T09:55:07.641Z",
+    "reviewer": "123"
   },
   {
     "id": "sub_1797069286737_vtd3x",
