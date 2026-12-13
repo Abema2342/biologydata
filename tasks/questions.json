@@ -8808,6 +8808,22 @@
               ]
             }
           ]
+        },
+        {
+          "id": 1797185742949,
+          "type": "image_labeling",
+          "text": "Подпишите название растения на фото (введите название на метку 1)",
+          "points": 1,
+          "image_url": "https://abema2342.github.io/BiologyContest/pictures/Волчье лыко.png",
+          "strokes": [],
+          "labels": [
+            {
+              "x": 99.72677595628416,
+              "y": 99.32684062599228,
+              "color": "#ffffff",
+              "accepted_answers": []
+            }
+          ]
         }
       ]
     }
