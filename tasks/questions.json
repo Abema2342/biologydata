@@ -8768,6 +8768,30 @@
           ]
         }
       ]
+    },
+    {
+      "id": "растения",
+      "name": "Растения",
+      "questions": [
+        {
+          "id": 1797185361081,
+          "type": "image_labeling",
+          "text": "Подпишите название растения на фото (введите название на метку 1)",
+          "points": 1,
+          "image_url": "https://abema2342.github.io/BiologyContest/pictures/Белена чёрная.png",
+          "strokes": [],
+          "labels": [
+            {
+              "x": 99.54462659380692,
+              "y": 99.64259839660424,
+              "color": "#fefafa",
+              "accepted_answers": [
+                "белена чёрная"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
