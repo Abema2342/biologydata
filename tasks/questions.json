@@ -395,6 +395,24 @@
               ]
             }
           ]
+        },
+        {
+          "id": 1797181929262,
+          "type": "image_labeling",
+          "text": "Укажите вид бактерий на фото (введите название на метку 1)",
+          "points": 1,
+          "image_url": "https://abema2342.github.io/BiologyContest/pictures/Стафилококки.png",
+          "strokes": [],
+          "labels": [
+            {
+              "x": 99.73448456880121,
+              "y": 99.66963919093278,
+              "color": "#ffffff",
+              "accepted_answers": [
+                "стафилококки"
+              ]
+            }
+          ]
         }
       ]
     },
