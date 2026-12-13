@@ -8618,24 +8618,6 @@
               ]
             }
           ]
-        },
-        {
-          "id": 1797072896018,
-          "type": "image_labeling",
-          "text": "Укажите вид бактерий на фото (введите название на метку 1)",
-          "points": 1,
-          "image_url": "https://abema2342.github.io/BiologyContest/pictures/Стрептококк.png",
-          "strokes": [],
-          "labels": [
-            {
-              "x": 99.6124031007752,
-              "y": 99.30840738820964,
-              "color": "#ffffff",
-              "accepted_answers": [
-                "стрептококк"
-              ]
-            }
-          ]
         }
       ]
     },
@@ -8656,6 +8638,24 @@
               "y": 99.15613938755077,
               "color": "#ffffff",
               "accepted_answers": []
+            }
+          ]
+        },
+        {
+          "id": 1797072896018,
+          "type": "image_labeling",
+          "text": "Укажите вид бактерий на фото (введите название на метку 1)",
+          "points": 1,
+          "image_url": "https://abema2342.github.io/BiologyContest/pictures/Стрептококк.png",
+          "strokes": [],
+          "labels": [
+            {
+              "x": 99.6124031007752,
+              "y": 99.30840738820964,
+              "color": "#ffffff",
+              "accepted_answers": [
+                "стрептококк"
+              ]
             }
           ]
         }
