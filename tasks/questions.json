@@ -413,6 +413,24 @@
               ]
             }
           ]
+        },
+        {
+          "id": 1797182005146,
+          "type": "image_labeling",
+          "text": "Укажите вид бактерий на фото (введите название на метку 1)",
+          "points": 1,
+          "image_url": "https://abema2342.github.io/BiologyContest/pictures/Диплококки.png",
+          "strokes": [],
+          "labels": [
+            {
+              "x": 99.5524181145454,
+              "y": 99.88868966998896,
+              "color": "#ffffff",
+              "accepted_answers": [
+                "диплококки"
+              ]
+            }
+          ]
         }
       ]
     },
