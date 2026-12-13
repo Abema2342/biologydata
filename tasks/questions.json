@@ -377,6 +377,24 @@
               ]
             }
           ]
+        },
+        {
+          "id": 1797180300441,
+          "type": "image_labeling",
+          "text": "Укажите вид бактерий на фото (введите название на метку 1)",
+          "points": 1,
+          "image_url": "https://abema2342.github.io/BiologyContest/pictures/Спириллы.png",
+          "strokes": [],
+          "labels": [
+            {
+              "x": 99.64345134167331,
+              "y": 99.86037920300024,
+              "color": "#ffffff",
+              "accepted_answers": [
+                "спириллы"
+              ]
+            }
+          ]
         }
       ]
     },
