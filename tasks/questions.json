@@ -8624,7 +8624,7 @@
           "type": "image_labeling",
           "text": "Укажите вид бактерий на фото",
           "points": 1,
-          "image_url": "Укажите вид бактерий на фото",
+          "image_url": "https://abema2342.github.io/BiologyContest/pictures/Стрептококк.png",
           "strokes": [],
           "labels": [
             {
