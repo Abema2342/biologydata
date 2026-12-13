@@ -1,21 +1,6 @@
 {
   "categories": [
     {
-      "id": "multiple_choice",
-      "name": "Выбор одного варианта",
-      "questions": []
-    },
-    {
-      "id": "text_input",
-      "name": "Ввод ответа",
-      "questions": []
-    },
-    {
-      "id": "table_fill",
-      "name": "Заполнение таблицы",
-      "questions": []
-    },
-    {
       "id": "image_labeling",
       "name": "Подпись на изображении",
       "questions": [
