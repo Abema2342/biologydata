@@ -229,24 +229,6 @@
       "name": "Бактерии",
       "questions": [
         {
-          "id": 1797072896018,
-          "type": "image_labeling",
-          "text": "Укажите вид бактерий на фото (введите название на метку 1)",
-          "points": 1,
-          "image_url": "https://abema2342.github.io/BiologyContest/pictures/Стрептококк.png",
-          "strokes": [],
-          "labels": [
-            {
-              "x": 99.6124031007752,
-              "y": 99.30840738820964,
-              "color": "#ffffff",
-              "accepted_answers": [
-                "стрептококк"
-              ]
-            }
-          ]
-        },
-        {
           "id": 1796663329061,
           "type": "table_fill",
           "text": "Заполните формы бактерий (название писать с маленькой буквы)",
@@ -374,6 +356,24 @@
               "color": "#ffffff",
               "accepted_answers": [
                 "кокки"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1797072896018,
+          "type": "image_labeling",
+          "text": "Укажите вид бактерий на фото (введите название на метку 1)",
+          "points": 1,
+          "image_url": "https://abema2342.github.io/BiologyContest/pictures/Стрептококк.png",
+          "strokes": [],
+          "labels": [
+            {
+              "x": 99.6124031007752,
+              "y": 99.30840738820964,
+              "color": "#ffffff",
+              "accepted_answers": [
+                "стрептококки"
               ]
             }
           ]
