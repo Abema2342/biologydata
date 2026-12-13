@@ -8790,6 +8790,24 @@
               ]
             }
           ]
+        },
+        {
+          "id": 1797185673715,
+          "type": "image_labeling",
+          "text": "Подпишите название растения на фото (введите название на метку 1)",
+          "points": 1,
+          "image_url": "https://abema2342.github.io/BiologyContest/pictures/Вех ядовитый.png",
+          "strokes": [],
+          "labels": [
+            {
+              "x": 99.63570127504553,
+              "y": 99.27703375370216,
+              "color": "#ffffff",
+              "accepted_answers": [
+                "вех ядовитый"
+              ]
+            }
+          ]
         }
       ]
     }
