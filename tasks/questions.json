@@ -431,6 +431,24 @@
               ]
             }
           ]
+        },
+        {
+          "id": 1797182059145,
+          "type": "image_labeling",
+          "text": "Укажите вид бактерий на фото (введите название на метку 1)",
+          "points": 1,
+          "image_url": "https://abema2342.github.io/BiologyContest/pictures/Вибрионы.png",
+          "strokes": [],
+          "labels": [
+            {
+              "x": 99.91655102305701,
+              "y": 98.65331887816498,
+              "color": "#ffffff",
+              "accepted_answers": [
+                "вибрионы"
+              ]
+            }
+          ]
         }
       ]
     },
