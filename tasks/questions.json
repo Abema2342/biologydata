@@ -229,22 +229,6 @@
       "name": "Бактерии",
       "questions": [
         {
-          "id": 1797161750901,
-          "type": "image_labeling",
-          "text": "Укажите вид бактерий на фото (введите название на метку 1)",
-          "points": 1,
-          "image_url": "https://abema2342.github.io/BiologyContest/pictures/Бациллы.png",
-          "strokes": [],
-          "labels": [
-            {
-              "x": 99.72677595628416,
-              "y": 99.15613938755077,
-              "color": "#ffffff",
-              "accepted_answers": []
-            }
-          ]
-        },
-        {
           "id": 1797072896018,
           "type": "image_labeling",
           "text": "Укажите вид бактерий на фото (введите название на метку 1)",
@@ -354,6 +338,24 @@
                   "value": "имеют форму спирально извитых или дугообразно изогнутых палочек",
                   "is_hint": false
                 }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1797161750901,
+          "type": "image_labeling",
+          "text": "Укажите вид бактерий на фото (введите название на метку 1)",
+          "points": 1,
+          "image_url": "https://abema2342.github.io/BiologyContest/pictures/Бациллы.png",
+          "strokes": [],
+          "labels": [
+            {
+              "x": 99.72677595628416,
+              "y": 99.15613938755077,
+              "color": "#ffffff",
+              "accepted_answers": [
+                "бациллы"
               ]
             }
           ]
