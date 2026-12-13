@@ -359,6 +359,24 @@
               ]
             }
           ]
+        },
+        {
+          "id": 1797180211327,
+          "type": "image_labeling",
+          "text": "Укажите вид бактерий на фото (введите название на метку 1)",
+          "points": 1,
+          "image_url": "https://abema2342.github.io/BiologyContest/pictures/Кокки.png",
+          "strokes": [],
+          "labels": [
+            {
+              "x": 99.64345134167331,
+              "y": 99.71627225267476,
+              "color": "#ffffff",
+              "accepted_answers": [
+                "кокки"
+              ]
+            }
+          ]
         }
       ]
     },
